@@ -1,5 +1,5 @@
 {% set name = "pythonradex" %}
-{% set version = "3.0.2" %}
+{% set version = "3.0.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pythonradex-{{ version }}.tar.gz
-  sha256: a7e5aa1419baef22ad166179f73af82ce380d059020cb0a791e69e0204485d5b
+  sha256: 3bed30c329fdfe81fa55aa8707678489ff306f06b07d830ad1f9de5437cbc38b
 
 build:
   noarch: python
